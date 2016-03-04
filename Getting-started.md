@@ -38,7 +38,7 @@
 *src/images/* - содержит изображения, *.png* и *.svg* спрайты.  
 *src/resource/* - содержит дополнительные ресурсы, в частности шрифты.  
 *src/scripts/* - папка с javascript файлами. Точка входа - *common.js*, здесь подключаются все остальные скрипты.    
-*src/styles/* - стили, точка входа *common.sass*.  
+*src/styles/* - стили, точка входа *common.sass*. Префиксы к правилам писать не нужно, стоит autoprefixer. Префиксы добавляются для двух последних версий браузеров, основывая на данных сайта [*Can I use*][5]
 *src/templates/* - slim-шаблоны.  
 *src/html/* - html-страницы.
 
@@ -48,3 +48,4 @@
 [2]: http://gulpjs.com/
 [3]: http://bower.io/
 [4]: http://sass-lang.com/
+[5]: http://caniuse.com/
