@@ -3,6 +3,7 @@
 ## Перед стартом
 
 Документация по SASS: [*SASS*][4], есть аналогичная на русском.  
+Документация по Slim для node.js: [*Slm*][6], почему-то не полная. Посмотреть как использовать include и extend можно вот  [*здесь*][7].
 
 У кого стоит WebStorm/PhpStorm в конфигах уже заложены задачи для запуска. Запускаем задачу ```development``` для запуска сборки или задачу ```open```, чтобы запустилась сборка и в браузере открылась верстка.  
 
@@ -55,3 +56,5 @@
 [3]: http://bower.io/
 [4]: http://sass-lang.com/
 [5]: http://caniuse.com/
+[6]: https://github.com/slm-lang/slm
+[7]: https://github.com/slm-lang/slm/tree/master/test/views
